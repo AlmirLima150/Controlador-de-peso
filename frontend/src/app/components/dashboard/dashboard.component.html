@@ -1,0 +1,36 @@
+<div class="container">
+  <h1>Controle de Peso</h1>
+
+  <div class="card add-weight">
+    <h2>Adicione uma nova entrada</h2>
+    <div class="form-group">
+        <label>Data:</label>
+        <input type="date" [(ngModel)]="newDate">
+    </div>
+    <div class="form-group">
+        <label>Peso (kg):</label>
+        <input type="number" [(ngModel)]="newWeight" placeholder="Ex: 75.5">
+    </div>
+    <button (click)="addWeight()">Adicionar Peso</button>
+  </div>
+
+  <div class="card history">
+    <h2>Histórico</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Peso</th>
+          <th>Ação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let entry of weights">
+          <td>{{ entry.date | date:'mediumDate' }}</td>
+          <td>{{ entry.weight }} kg</td>
+          <td><button (click)="deleteWeight(entry.id)" class="btn-delete">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

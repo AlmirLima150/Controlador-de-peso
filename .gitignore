@@ -1,0 +1,28 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+
+# Angular / Node.js
+node_modules/
+dist/
+.angular/
+package-lock.json
+# Manter package-lock.json geralmente é recomendado, mas em monorepos de estudo às vezes geram conflito se não gerenciados. 
+# Vou deixar comentado o package-lock para ignorar se desejar, mas o padrão é manter.
+# /frontend/package-lock.json
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
